@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.landing {
+  height: 100vh;
+  background: url("../assets/download\ \(2\).jpeg")no-repeat center/cover fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+}
+
+.landing-container {
+  animation: fadeInUp 1s ease;
+}
+
+.app-title {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
+
+.landing-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.gradient-btn {
+  background: linear-gradient(45deg, #a100ff, #6f00ff);
+  color: white;
+}
+
+.gradient-btn:hover {
+  opacity: 0.85;
+}
+
+.outlined-btn {
+  border: 2px solid white;
+  color: white;
+}
+
+.outlined-btn:hover {
+  background: white;
+  color: #6a11cb;
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

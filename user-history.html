@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User History | Smart Library</title>
+  <link rel="stylesheet" href="styles/user-history.css" />
+</head>
+<body class="dashboard">
+  <aside class="sidebar">
+    <h2 class="logo"> User</h2>
+    <nav>
+      <a href="user.html">Books</a>
+      <a href="user-history.html" class="active">History</a>
+      <a href="login.html" class="logout">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header>
+      <h1>My Borrow/Return History</h1>
+    </header>
+
+    <section id="historyContainer" class="history-table"></section>
+  </main>
+
+  <script src="scripts/init.js"></script>
+  <script src="scripts/user-history.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Books | Smart Library</title>
+  <link rel="stylesheet" href="styles/admin-books.css" />
+</head>
+<body class="dashboard">
+  <aside class="sidebar">
+    <h2 class="logo"> Admin</h2>
+    <nav>
+      <a href="admin-books.html" class="active">Books</a>
+      <a href="admin-users.html">Users</a>
+      <a href="admin-history.html">History</a>
+      <a href="login.html" class="logout">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header>
+      <h1>Books Management</h1>
+      <button id="addBookBtn" class="btn gradient-btn">+ Add New Book</button>
+    </header>
+
+    <section id="booksContainer" class="books-grid"></section>
+  </main>
+
+  <script src="scripts/init.js"></script>
+  <script src="scripts/admin-books.js"></script>
+</body>
+</html>

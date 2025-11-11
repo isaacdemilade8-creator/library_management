@@ -1,0 +1,107 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Juliet and Romeo",
+      "author": "William Shakespeare",
+      "description": "A timeless tragic romance between two star-crossed lovers.",
+      "cover": "assets/romeo and juliet.jpeg",
+      "status": "available",
+      "borrowedBy": null
+    },
+    {
+      "id": 2,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "description": "A novel about racial injustice and childhood innocence in the Deep South.",
+      "cover": "assets/download (4).jpeg",
+      "status": "available",
+      "borrowedBy": null
+    },
+    {
+      "id": 3,
+      "title": "The Grapes of Wrath",
+      "author": "John Steinbeck",
+      "description": "Follows a family's struggle during the Great Depression in America.",
+      "cover": "assets/images.webp",
+      "status": "available",
+      "borrowedBy": null
+    },
+    {
+      "id": 4,
+      "title": "The Sound and the Fury",
+      "author": "William Faulkner",
+      "description": "A powerful Southern novel about a family's downfall.",
+      "cover": "assets/download (2).jpeg",
+      "status": "available",
+      "borrowedBy": null
+    },
+    {
+      "id": 5,
+      "title": "A Passage to India",
+      "author": "E.M. Forster",
+      "description": "A story exploring friendship, culture, and colonialism in British India.",
+      "cover": "assets/download (3).jpeg",
+      "status": "available",
+      "borrowedBy": null
+    },
+    {
+      "id": 6,
+      "title": "In Search of Lost Time",
+      "author": "Marcel Proust",
+      "description": "An exploration of memory, love, and society across seven volumes.",
+      "cover": "assets/download.jpeg",
+      "status": "available",
+      "borrowedBy": null
+    },
+    {
+      "id": 7,
+      "title": "Moby-Dick",
+      "author": "Herman Melville",
+      "description": "The classic tale of obsession and revenge against the white whale.",
+      "cover": "assets/romeo and juliet.jpeg",
+      "status": "available",
+      "borrowedBy": null
+    },
+    {
+      "id": 8,
+      "title": "Ulysses",
+      "author": "James Joyce",
+      "description": "A complex and innovative exploration of everyday life in Dublin.",
+      "cover": "assets/download (4).jpeg",
+      "status": "available",
+      "borrowedBy": null
+    },
+    {
+      "id": 9,
+      "title": "Don Quixote",
+      "author": "Miguel de Cervantes",
+      "description": "A satirical adventure of a man who imagines himself a knight.",
+      "cover": "assets/download (1).jpeg",
+      "status": "available",
+      "borrowedBy": null
+    },
+    {
+      "id": 10,
+      "title": "Lord of the Flies",
+      "author": "William Golding",
+      "description": "A group of boys stranded on an island descend into savagery.",
+      "cover": "assets/download (2).jpeg",
+      "status": "available",
+      "borrowedBy": null
+    }
+  ],
+  "users": [
+    {
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "username": "john",
+      "password": "john123",
+      "role": "user"
+    }
+  ],
+  "history": []
+}

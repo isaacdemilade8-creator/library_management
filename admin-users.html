@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Users | Smart Library</title>
+  <link rel="stylesheet" href="styles/admin-users.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard">
+  <aside class="sidebar">
+    <h2 class="logo"> Admin</h2>
+    <nav>
+      <a href="admin-books.html">Books</a>
+      <a href="admin-users.html" class="active">Users</a>
+      <a href="admin-history.html">History</a>
+      <a href="../login.html" c lass="logout">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header>
+      <h1>Users Management</h1>
+      <button id="addUserBtn" class="btn gradient-btn">+ Add New User</button>
+    </header>
+    <div id="chartsContainer" style="display: flex; justify-content: space-around; margin-bottom: 30px;">
+  <!-- <div>
+    <h3>Users Borrowed</h3>
+    <canvas id="usersChart" width="200" height="200"></canvas>
+  </div> -->
+  <div>
+    <h3>Books Borrowed</h3>
+    <canvas id="booksChart" width="200" height="200"></canvas>
+  </div>
+</div>
+
+    <section id="usersContainer" class="users-table"></section>
+  </main>
+
+  <script src="scripts/admin-users.js"></script>
+</body>
+</html>
+ 

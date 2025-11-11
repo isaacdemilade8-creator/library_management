@@ -1,0 +1,44 @@
+body {
+      font-family: "Poppins", sans-serif;
+      background: url("../assets/download.jpeg") no-repeat center/cover fixed;
+      color: white;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+    }
+
+    .btn-container {
+      display: flex;
+      gap: 20px;
+    }
+
+    button {
+      background: white;
+      color: #007b7f;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #eaf3f1;
+      transform: scale(1.05);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      color: #cce9e9;
+    }
